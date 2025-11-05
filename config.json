@@ -1,0 +1,23 @@
+{
+  "default_user_id": "3525KipG2bfeKLCfjQrDfMUowXz",
+  "websocket": {
+    "server_hostname": "proxy2.wynd.network",
+    "ports": [4444, 4650],
+    "ping_interval": 10,
+    "reconnect_delay_min": 0.1,
+    "reconnect_delay_max": 1.0,
+    "version": "4.26.2",
+    "extension_id": "lkbnfiajjmbhnfledhphioinpickokdi"
+  },
+  "proxy": {
+    "file": "proxy.txt",
+    "default_count": 10,
+    "max_concurrent": 100
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan> - <level>{message}</level>",
+    "rotation": "10 MB",
+    "retention": "7 days"
+  }
+}
